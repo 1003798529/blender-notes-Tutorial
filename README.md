@@ -20,7 +20,10 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 
 回到仓库，点击添加说明文件Add a README，Go back to the repository and click Add a README
 ![](说明文件.png)
+
 名字必须是README.md，不然看不到，不要修改，The name has to be README.md, otherwise it won't be visible. Don't change it.
+
+写完点击提交更改Commit changes...    Click 'Commit changes...' after writing
 ![](说明文件名字的坑.png)
 
 接着就可以愉快的填写了，要回车两次，或者用代码块来间隔，Then you can happily start filling it out, you need to press Enter twice, or use a code block to separate.
@@ -31,7 +34,7 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 ## 接下来就是如何使用图片、gif、链接、下载文件
 ## Next is how to use images, GIFs, links, and download files
 
-
+![](添加文件英文.png)
 
 这些是一些格式，可以搜索或者问ai找到
 These are some formats, you can search for them or ask AI to find them.
