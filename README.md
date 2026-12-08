@@ -4,6 +4,7 @@ You can see it by clicking the blue link below
 
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
 
+## 1如何创建How to create
 
 首先，右上角，新建仓库，First, at the top right, create a new repository
 
@@ -22,7 +23,13 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 名字必须是README.md，不然看不到，不要修改，The name has to be README.md, otherwise it won't be visible. Don't change it.
 ![](说明文件名字的坑.png)
 
-接着就可以愉快的填写了，要回车两次，或者用代码块来间隔
+接着就可以愉快的填写了，要回车两次，或者用代码块来间隔，Then you can happily start filling it out, you need to press Enter twice, or use a code block to separate.
+
+![](代码块写法.png)
+
+
+## 接下来就是如何使用图片、gif、链接、下载文件
+## Next is how to use images, GIFs, links, and download files
 
 
 
