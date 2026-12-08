@@ -65,6 +65,8 @@ gif工具  GIF tool-----ScreenToGif
 https://nicke.tech/n-studio?migrated=true
 https://github.com/NickeManarin/ScreenToGif
 
+唯一要注意的是大小要正方形1080*1080
+The only thing to keep in mind is that the size should be a square, 1080*1080.
 ```
 ## 目录Table of Contents
 ![](骨骼名字参考.png)
