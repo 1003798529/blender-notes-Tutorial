@@ -37,6 +37,7 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 ![](添加文件英文.png)
 
 记得先改好名字，不然到时候难修改Remember to change the name first, or it'll be hard to fix later.
+
 上传完直接点击提交更改Commit changes，Click right after uploading Commit changes
 ![](上传文件英文.png)
 
@@ -50,8 +51,9 @@ These are some formats, you can search for them or ask AI to find them.
 ![](调整原点.gif)
 ```
 
-这是链接其他的md，最好的方法是用截图然后提取文字
-This links to other MDs, the best way is to use screenshots and then extract the text
+这是链接其他的md，最好的方法是用截图然后提取文字，有些可能中英文符号，或者空格的原因就会名字对不上
+
+This links to other MDs. The best way is to use screenshots and then extract the text. Some names might not match up because of Chinese/English symbols or spaces.
 
 ```
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
