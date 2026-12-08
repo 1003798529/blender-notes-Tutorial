@@ -4,18 +4,6 @@ You can see it by clicking the blue link below
 
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
 
-这下面我就写下怎么自己上传github，
-Below, I’ll write down how to upload to GitHub by yourself
-```
-这些是一些格式，可以搜索或者问ai找到
-These are some formats, you can search for them or ask AI to find them.
-
-## 目录Table of Contents
-- [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
-[下载示例文件](钩挂修改-衰减编辑物体.blend?raw=true)
-![](骨骼名字参考.png)
-![](调整原点.gif)
-```
 
 首先，右上角，新建仓库，First, at the top right, create a new repository
 
@@ -33,8 +21,13 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 ![](说明文件.png)
 名字必须是README.md，不然看不到，不要修改，The name has to be README.md, otherwise it won't be visible. Don't change it.
 ![](说明文件名字的坑.png)
+
 接着就可以愉快的填写了，要回车两次，或者用代码块来间隔
 
+![](代码块.png)
+
+这些是一些格式，可以搜索或者问ai找到
+These are some formats, you can search for them or ask AI to find them.
 ```
 ## 目录Table of Contents
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
