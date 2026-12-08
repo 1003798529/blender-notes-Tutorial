@@ -1,7 +1,14 @@
 点击下面的蓝色链接就能看到，我玩blender遇到的困难和解决方法
 You can see it by clicking the blue link below，The difficulties I encountered with Blender and how I solved them
 ## 目录Table of Contents
-blender插件推荐Blender plugin recommendations
+blender插件推荐Blender plugin recommendations，
+
+双语翻译，Bilingual Translation Toolbox
+
+非常适合观看英文教程、操作和搜索perfect for watching English tutorials, following instructions, and searching.
+
+https://github.com/zxsama/BilingualTranslationToolkit
+[双语翻译工具箱](https://github.com/zxsama/BilingualTranslationToolkit)
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
 
 ## 1如何创建How to create
