@@ -33,8 +33,10 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 
 ## 接下来就是如何使用图片、gif、链接、下载文件
 ## Next is how to use images, GIFs, links, and download files
-
+添加文件Add file，上传文件Upload files
 ![](添加文件英文.png)
+
+记得先改好名字，不然到时候难修改Remember to change the name first, or it'll be hard to fix later.
 
 这些是一些格式，可以搜索或者问ai找到
 These are some formats, you can search for them or ask AI to find them.
