@@ -72,7 +72,9 @@ This links to other MDs. The best way is to use screenshots and then extract the
 [下载示例文件](钩挂修改-衰减编辑物体.blend?raw=true)
 ```
 
-这是网址跳转，这些写可以命名，就不会有一大串数字英文This is a URL redirect. You can name these things, so you won't have a long string of numbers and letters.
+这是网址跳转，这些写可以命名，就不会有一大串数字英文
+
+This is a URL redirect. You can name these things, so you won't have a long string of numbers and letters.
 
 ```
 [双语翻译工具箱](https://github.com/zxsama/BilingualTranslationToolkit)
