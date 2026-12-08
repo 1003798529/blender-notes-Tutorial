@@ -1,7 +1,7 @@
 点击下面的蓝色链接就能看到，
 You can see it by clicking the blue link below
 ## 目录Table of Contents
-
+blender插件推荐Blender plugin recommendations
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
 
 ## 1如何创建How to create
