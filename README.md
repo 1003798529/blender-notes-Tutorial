@@ -10,14 +10,14 @@ blender插件推荐Blender plugin recommendations，
 https://github.com/zxsama/BilingualTranslationToolkit
 [双语翻译工具箱](https://github.com/zxsama/BilingualTranslationToolkit)
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
-## 0 打开guithub open guithub
+## 0 打开guithub -- open guithub
 工具 tool
 
 Watt Toolkit
 
-忘记怎么找到的，反正很好用，也能加速steam，我也不清楚其他的国家的情况，多搜索多问就能找到
+忘记怎么找到的，反正很好用，也能加速steam，我也不清楚其他的国家的情况，多搜索多问就能找到加速器
 
-I forgot how I found it, but it works really well and can even speed up Steam. I'm not sure about the situation in other countries, just search and ask around and you'll find it.
+I forgot how I found it, but it's really useful and can speed up Steam. I'm not sure about the situation in other countries, but if you search and ask around, you can find a booster.
 
 ## 1如何创建How to create
 
