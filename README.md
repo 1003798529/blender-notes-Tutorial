@@ -12,6 +12,7 @@ https://github.com/zxsama/BilingualTranslationToolkit
 
 - [00.ai提问篇](./00.ai提问篇.md)
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
+- [02.眼睛高光椭圆旋转、驱动器](./02.眼睛高光椭圆旋转、驱动器.md)
 - 
 ## 0 打开guithub -- open guithub
 工具 tool
