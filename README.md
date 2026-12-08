@@ -10,7 +10,10 @@ Below, I’ll write down how to upload to GitHub by yourself
 首先新建仓库，First, create a new repository
 
 ```
+## 目录Table of Contents
+- [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
 [下载示例文件](钩挂修改-衰减编辑物体.blend?raw=true)
 ![](骨骼名字参考.png)
 ![](调整原点.gif)
 ```
+
