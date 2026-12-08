@@ -1,5 +1,5 @@
-点击下面的蓝色链接就能看到，
-You can see it by clicking the blue link below
+点击下面的蓝色链接就能看到，我玩blender遇到的困难和解决方法
+You can see it by clicking the blue link below，The difficulties I encountered with Blender and how I solved them
 ## 目录Table of Contents
 blender插件推荐Blender plugin recommendations
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
