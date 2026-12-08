@@ -24,7 +24,7 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 
 接着就可以愉快的填写了，要回车两次，或者用代码块来间隔
 
-![](代码块.png)
+
 
 这些是一些格式，可以搜索或者问ai找到
 These are some formats, you can search for them or ask AI to find them.
