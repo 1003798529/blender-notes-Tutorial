@@ -6,8 +6,30 @@ You can see it by clicking the blue link below
 
 这下面我就写下怎么自己上传github，
 Below, I’ll write down how to upload to GitHub by yourself
+```
+这些是一些格式，可以搜索或者问ai找到
+These are some formats, you can search for them or ask AI to find them.
 
-首先新建仓库，First, create a new repository
+## 目录Table of Contents
+- [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
+[下载示例文件](钩挂修改-衰减编辑物体.blend?raw=true)
+![](骨骼名字参考.png)
+![](调整原点.gif)
+```
+
+首先，右上角，新建仓库，First, at the top right, create a new repository
+
+![](新建仓库英文.png)
+
+Repository name仓库名字，这里只能填英文，名称建议不要有空格，用-来代替，Repository name，only English can be entered here. It's recommended not to use spaces in the name; use - instead.
+
+Description描述，这里可以填写其他语言，Description, you can fill in other languages here
+
+写完点击Create repository创建仓库，After writing, click 'Create repository' to create the repo
+
+![](储存库名字英文.png)
+
+
 
 ```
 ## 目录Table of Contents
@@ -16,4 +38,3 @@ Below, I’ll write down how to upload to GitHub by yourself
 ![](骨骼名字参考.png)
 ![](调整原点.gif)
 ```
-
