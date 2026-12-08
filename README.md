@@ -37,13 +37,28 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 ![](添加文件英文.png)
 
 记得先改好名字，不然到时候难修改Remember to change the name first, or it'll be hard to fix later.
+上传完直接点击提交更改Commit changes，Click right after uploading Commit changes
+![](上传文件英文.png)
+
 
 这些是一些格式，可以搜索或者问ai找到
 These are some formats, you can search for them or ask AI to find them.
+
 ```
 ## 目录Table of Contents
-- [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
-[下载示例文件](钩挂修改-衰减编辑物体.blend?raw=true)
 ![](骨骼名字参考.png)
 ![](调整原点.gif)
+```
+
+这是链接其他的md，最好的方法是用截图然后提取文字
+This links to other MDs, the best way is to use screenshots and then extract the text
+
+```
+- [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
+```
+
+这是点击就能自动下载文件，This is a file you can download automatically with just a click
+
+```
+[下载示例文件](钩挂修改-衰减编辑物体.blend?raw=true)
 ```
