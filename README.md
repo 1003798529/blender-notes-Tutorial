@@ -33,6 +33,8 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 ![](说明文件.png)
 名字必须是README.md，不然看不到，不要修改，The name has to be README.md, otherwise it won't be visible. Don't change it.
 ![](说明文件名字的坑.png)
+接着就可以愉快的填写了，要回车两次，或者用代码块来间隔
+
 ```
 ## 目录Table of Contents
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
