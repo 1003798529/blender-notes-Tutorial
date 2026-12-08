@@ -52,6 +52,11 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 这些是一些格式，可以搜索或者问ai找到
 These are some formats, you can search for them or ask AI to find them.
 
+gif工具  GIF tool-----ScreenToGif
+
+https://nicke.tech/n-studio?migrated=true
+https://github.com/NickeManarin/ScreenToGif
+
 ```
 ## 目录Table of Contents
 ![](骨骼名字参考.png)
@@ -72,7 +77,7 @@ This links to other MDs. The best way is to use screenshots and then extract the
 [下载示例文件](钩挂修改-衰减编辑物体.blend?raw=true)
 ```
 
-这是网址跳转，这些写可以命名，就不会有一大串数字英文
+这是网址跳转，这些可以命名，就不会有一大串数字英文
 
 This is a URL redirect. You can name these things, so you won't have a long string of numbers and letters.
 
