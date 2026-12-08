@@ -9,7 +9,10 @@ blender插件推荐Blender plugin recommendations，
 
 https://github.com/zxsama/BilingualTranslationToolkit
 [双语翻译工具箱](https://github.com/zxsama/BilingualTranslationToolkit)
+
+- [00.ai提问篇](./00.ai提问篇.md)
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
+- 
 ## 0 打开guithub -- open guithub
 工具 tool
 
