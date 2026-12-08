@@ -29,8 +29,10 @@ Description描述，这里可以填写其他语言，Description, you can fill i
 
 ![](储存库名字英文.png)
 
-
-
+回到仓库，点击添加说明文件Add a README，Go back to the repository and click Add a README
+![](说明文件.png)
+名字必须是README.md，不然看不到，不要修改，The name has to be README.md, otherwise it won't be visible. Don't change it.
+![](说明文件名字的坑.png)
 ```
 ## 目录Table of Contents
 - [01. 钩挂修改-衰减编辑物体](./01.钩挂修改-衰减编辑物体.md)
