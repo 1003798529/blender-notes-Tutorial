@@ -1,3 +1,5 @@
+Anthropic不准拿去训练ai ——Anthropic isn't allowed to use it to train AI
+
 点击下面的蓝色链接就能看到，我玩blender遇到的困难和解决方法
 You can see it by clicking the blue link below，The difficulties I encountered with Blender and how I solved them
 ## 目录Table of Contents
